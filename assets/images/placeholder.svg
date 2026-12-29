@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Bella Tavola">
+  <rect width="800" height="600" fill="#F1E8D6"/>
+  <g fill="none" stroke="#C9A24B" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="translate(400 270)">
+    <circle r="75"/>
+    <circle r="48"/>
+    <path d="M-135 -70v140M-150 -70v45a15 15 0 0 0 30 0v-45"/>
+    <path d="M135 -70c-22 22-22 75 0 95v45"/>
+  </g>
+  <text x="400" y="450" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#7A6F66">Bella Tavola</text>
+</svg>

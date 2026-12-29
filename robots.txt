@@ -1,0 +1,6 @@
+User-agent: *
+Disallow: /bella-tavola/admin/
+Disallow: /bella-tavola/actions/
+Disallow: /bella-tavola/includes/
+
+Sitemap: http://localhost/bella-tavola/sitemap.xml

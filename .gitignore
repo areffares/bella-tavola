@@ -1,0 +1,8 @@
+includes/config.local.php
+uploads/menu/*
+!uploads/menu/.gitkeep
+storage/mail/*
+!storage/mail/.gitkeep
+.vscode/
+Thumbs.db
+.DS_Store
